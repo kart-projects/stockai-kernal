@@ -1,0 +1,20 @@
+{
+  "name": "stockai-kernel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StockAI Pro Backend - API, Infrastructure, and SDK",
+  "scripts": {
+    "dev": "pnpm --filter api dev",
+    "build": "pnpm --filter api build && pnpm --filter @stockai/sdk build",
+    "build:api": "pnpm --filter api build",
+    "build:sdk": "pnpm --filter @stockai/sdk build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@9.14.2"
+}
